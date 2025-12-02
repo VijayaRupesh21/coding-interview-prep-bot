@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "link": "https://leetcode.com/problems/two-sum/",
+    "hint": "Try using a hash map to store seen values.",
+    "solution": "Use a dictionary to store value:index while iterating; for each num check if target-num exists."
+  },
+  {
+    "id": 2,
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "hint": "Maintain a sliding window with unique characters.",
+    "solution": "Use two pointers and a map to track current window characters."
+  }
+]
